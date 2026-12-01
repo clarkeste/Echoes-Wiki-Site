@@ -15,6 +15,8 @@ Indirect-fire weapons such as artillery often function at Strategic Range, as do
 
 **400-2000 meters of distance** is the distance approximately represented by Strategic.
 
+Strategic Range is a [[Range Bands|Range Band]].
+
 ### Movement
 It is usually not possible to move between [[Extreme Range|Extreme]] and Strategic range in an [[Encounter|Encounter]].
 

@@ -10,7 +10,7 @@ Vicious is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell Crea
 Active: No
 Stacks: Yes
 Limit: 4
-Vicious represents the ability to interact with [[Critical Injury|Critical Injuries]]—whether that be to cause them, or heal them.
+Vicious represents the ability to cause injury and be especially aggressive or ferocious, and is particularly related to [[Critical Injury|Critical Injuries]]—but whether that be to cause them, heal them, or protect against them, depends on the Spell.
 
 When an [[Attack|Attack Spell]] scores a Critical Injury, the [[Character|target]] adds ten times the Vicious rating to their Critical Injury roll. With Vicious 3, for example, the victim adds +30 to their [[Critical Hit|Critical Hit]] result.
 

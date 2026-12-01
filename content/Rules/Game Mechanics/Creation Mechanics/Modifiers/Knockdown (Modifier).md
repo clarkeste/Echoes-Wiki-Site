@@ -12,11 +12,11 @@ Item Rarity: Common
 ---
 Knockdown is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell Creation|Spell]], and [[Potion Creation]]. It is based off the [[Knockdown (Active) (Quality)|Knockdown Quality]].
 
-### [[Spell Creation]]: Knockdown (1)
+### [[Spell Creation]]: Knockdown (2)
 Active: Yes
 Stacks: No (Singular)
 Limit: 1
-Knockdown represents the ability to knock [[Adversary|others]] off their feet, cause them to lose their footing—or in preventive cases, remove their ability to stay stable and upright.
+Knockdown usually represents the ability to knock [[Adversary|others]] off their feet—but can, in some cases such as [[Invoke]], represent forces and momentum that are without solid form.
 
 In successful [[Attack|Attack Spells]], when Knockdown triggers, the target is knocked [[Prone]]. Knockdown requires 2 [[Advantage|Advantages]] to trigger, plus one additional Advantage per [[Silhouette]] of the target beyond one.
 

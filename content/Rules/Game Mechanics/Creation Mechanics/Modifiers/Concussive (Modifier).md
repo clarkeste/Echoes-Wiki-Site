@@ -16,9 +16,9 @@ Concussive is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell C
 Active: Yes
 Stacks: Yes
 Limit: None
-The effects of Concussive are often related to strength, or blows so punishing that they stun a target for a time. When combined with [[Ensnare (Modifier)|Ensnare]] on a Spell, that Spell becomes icy.
+The effects of Concussive are often related to strength, or blows so punishing that they stun a target for a time. When used on a Spell, that Spell can become icy.
 
-When activated on a successful [[Attack|Attack Spell]], the target is [[Staggered]] for a number of rounds equal to the weapon's Concussive rating. A Staggered target loses their [[Actions|Action]] and may not take any further Actions until the [[Status Effects|effect]] is cleared.
+When activated on a successful [[Attack|Attack Spell]], the target is [[Staggered]] for a number of their Turns equal to the Spell's Concussive rating. A Staggered target loses their [[Actions|Action]] and may not take any further Actions until the [[Status Effects|effect]] is cleared.
 
 ### [[Potion Creation]]: Concussive (5)
 Rarity: Uncommon
@@ -33,4 +33,4 @@ Rarity: Uncommon
 Active: Yes
 Stacks: Yes
 Limit: None
-When activated, the target is [[Staggered]] for a number of Rounds equal to the weapon's Concussive rating. A Staggered target loses their [[Actions|Action]] and may not take any further Actions until the [[Status Effects|effect]] is cleared.
+When activated, the target is [[Staggered]] for a number of their Turns equal to the Weapon's Concussive rating. A Staggered target loses their [[Actions|Action]] and may not take any further Actions until the [[Status Effects|effect]] is cleared.

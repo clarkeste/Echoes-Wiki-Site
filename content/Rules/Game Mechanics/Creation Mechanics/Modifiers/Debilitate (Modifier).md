@@ -14,7 +14,7 @@ Debilitate is a [[Modifiers|Modifier]] used in [[Spell Creation|Spell]] and [[Po
 Active: Yes
 Stacks: Yes
 Limit: None
-Debilitate has the power to disable its targets, particularly affecting their capacity to use [[Spell Creation|Magic]], for a short period of time.
+Debilitate has the power to affect an individual’s capacity for [[Spell Creation|Magic]], or the efficacy of sorcery generally, for a period of time.
 
 In an [[Attack Check]], disables the ability for the opponent to cast magic for Rounds equal to the attack’s Debilitate rating. A Character suffering from this has the [[Debilitated]] [[Status Effects|Status Effect.]] To apply, must spend 4 [[Advantage|Advantages]] or a [[Triumph]] on a successful check that would deal [[Damage]]. If Debilitate is used, then the attack deals no Damage.
 

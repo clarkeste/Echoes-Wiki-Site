@@ -19,4 +19,4 @@ Image:
 **Activation:** Passive
 **Ranked**: No
 
-Your [[Character]] adds +2 [[Damage]] to Melee [[Attack Check|Attacks]] for each [[Critical Injury|Critical Injury]] they are currently suffering.
+Your [[Character]] adds +1 [[Damage]] to Melee [[Attack Check|Attacks]] for each [[Critical Injury|Critical Injury]] they are currently suffering. They also add +2 [[Damage]] to Melee Attacks when they are more than halfway to exceeding their [[Wound Threshold]].

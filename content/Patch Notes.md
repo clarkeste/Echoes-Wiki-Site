@@ -1,3 +1,60 @@
+# 1.4.3
+
+### Mechanics
+- Added a new use for [[Sacred Points]]. If an Attack deals enough [[Wounds]] or [[Strain]] to [[Incapacitated|incapacitate]] a [[Character]], that Character may now spend a Sacred Point to instead reduce the amount of Wounds or Strain suffered to be one short of the amount needed to incapacitate them. This can only be done once per [[Encounter]] and if the damage suffered is not overwhelming.
+- Added new [[Actions|Action]] ideas to the [[Actions]] page
+- Clarified that [[Weapons]] and [[Spell Creation|Spells]] with both [[Slow-Firing (Passive) (Quality)|Slow-Firing]] and [[Prepare (Passive) (Quality)|Prepare]] cannot begin to Prepare or Re-Prepare their Weapon or Spell until the Slow-Firing cooldown has expired
+- Made [[Light Haze]] add 3 [[Setback Dice|Setbacks]] instead of 2 if you are [[Attack Check|Attacking]] from inside it
+- Added the [[Miasma]] [[Hazards|Hazard]]
+- [[Thick Haze]] now only usually deals 1 [[Strain]] per [[Maneuvers|Maneuver]] used, and the Avoidance Check is easier but no longer lasts for an entire [[Encounter]]—just until the end of the next Round.
+- Changed it so that Weapons or Spells [[Slow-Firing (Passive) (Quality)|Slow-Firing]] to require a number of the user’s *Turns* to pass before it can be used again, instead of Rounds. In 99% of cases, this will be basically no change whatsoever.
+- Changed all the [[Status Effects|Status Effect]]-causing [[Qualities]] to cause that Status Effect for a number of the target’s Turns, instead of a number of Rounds. Again, in 99% of cases this is exactly the same. I wonder why I’m making this change, then… mwhahwaha
+- The ‘Crippled’ [[Critical Injury]] has been added to the Critical Injury table. It is only visible in [[RPGSessions]].
+
+
+### Spell Creation
+- Spell Slots have been increased. Now, you may have an amount of Spells active on your [[Character Sheet]] equal to 5 + [[Willpower]] + [[Force]], as opposed to just 5 + [[Willpower]].
+- The descriptions of almost all [[Spell Creation|Spell]] [[Modifiers|Modifiers]] were altered slightly to provide better hints and information as to what the Modifiers do across various Base Powers.
+- [[Manipulate]]’s default Base Power no longer lets you spend 2 [[Advantage]] to keep a target Gripped after they were Hurled. That is now the territory of a certain [[Modifiers|Modifier]] on Manipulate
+- [[Dispel]] default range is now [[Engaged Range|Engaged]] instead of [[Short Range|Short]], and using it no longer makes the caster unable to cast the dispelled Spell again for 2 Rounds as it it did previously.
+- Using a [[Sacred Points|Sacred Point]] to [[Dispel]] a [[Spell Creation|Spell]] as it is being cast now adds one automatic [[Failure]] to the attempt to do so.
+- Rewrote [[Enchantment]]’s description to be clearer about certain rules, primarily MP cost
+- Made it so that only a small, select group of [[Modifiers]] could be used on [[Enchantment]] Spells. Previously, all Modifiers could be used, however most of them did nothing.
+- Added rules on how Invoking [[Cover]] works using the [[Invoke]] [[Spell Creation|Spell]] Base Power
+- Added rules on dropping Invoked objects onto targets, or summoning cells around them
+- The [[Blast (Modifier)|Blast]] limit in [[Spell Creation]] is now 12 instead of 14.
+- The [[Clumsy (Modifier)]] Drawback was added to [[Spell Creation|Spellcasting]]
+- The [[Time Limit (Modifier)]] Drawback was added to [[Spell Creation|Spellcasting]]
+- The MP cost of [[Knockdown (Modifier)|Knockdown]] was increased from 1 to 2.
+- The MP cost of [[Stun Damage (Modifier)|Stun Damage]] was increased from 1 to 2
+
+
+
+#### Talents
+- The [[Talents|Talent]] ‘[[Counter-Stance]]’ has been added
+- The [[Talents|Talent]] ‘[[Torment (Improved)]]’ has been added
+- The [[Spell Creation|Magic]] [[Talents|Talent]] ‘[[Unyielding Influence]]’ has been added
+- [[Crucial Casting]] now also works on [[Manipulate]]
+- [[Did My Puppet Entertain You?]] now has clearer rules on its Invoked creation invulnerability, and now the Spell selected by the [[Talents|Talent]] to no longer be limited by [[Range Bands|Range]] also cannot be Dispelled by traditional means.
+- Made [[Marked For Elimination]] Ranked, reduced the Damage penalty from -2 to -1, and added information on how to undo a Mark on a target.
+- [[Torment]] is now ranked, instead of always adding a single [[Boost Dice|Boost Die]]
+- [[Am I Late?]] has been changed. Instead of giving two free Actions if a [[Character]] with it suffers 20 [[Damage]] during a Round, it now has a new ability related to adjacency. 
+- [[Last Line of Defense]] now only grants +1 Damage per [[Critical Injury]] instead of +2, as that +2 number could’ve quickly gotten out of hand. Additionally, a [[Character]] with [[Last Line of Defense]] now deals +2 [[Damage]] when they are more than halfway to exceeding their [[Wound Threshold]].
+- [[Distance Between Hearts]] now allows the [[Character]] using [[Bodyguard]] to also benefit from the effects of [[Bodyguard]] if they are protecting 2 or more Characters at once 
+- [[Bodyguard (Improved)]] can now be used once per [[Encounter]] instead of once per day
+- [[Overwatch]] is now a Tier 4 [[Talents|Talent]] and is no longer Ranked. Its wording should be more streamlined as well
+- [[Master Helmsman]] is now a Tier 4 [[Talents|Talent]]
+- [[Unstoppable]] is now a Tier 1 [[Talents|Talent]]
+- When Braced by using the [[Brace]] [[Talents|Talent]], a [[Character]] is now immune to being Shoved
+- The [[Spell Creation|Magic]] [[Talents|Talent]] ‘Vulnerability Laundering’ was removed. Its effect, which was to create phylacteries which granted [[Soak]] to the user, was moved to be the effect of a certain [[Invoke]] [[Spell Creation|Spell]] composition instead.
+- The [[Talents|Talent]] ‘Destiny Is At Work, Then’ has been removed. While I liked the name, I felt like there was little strategy to it; it basically just gave you bonuses for missing.
+- The [[Talents|Talent]] ‘Do Not Look Away’ has been removed. It had the same effect as ‘Threaten’ from Realms of Terrinoth; ultimately I felt it wasn’t quite interesting enough to keep its place.
+
+
+### Website
+- [[First Hyrulean Civil War]] and related articles have been updated with additional information from the new edition of Ocarina of Time.
+
+
 # 1.4.2
 
 ### Mechanics
@@ -99,7 +156,7 @@
 - Added [[Wagon]]
 - Increased [[Encumbrance]] of [[Rope]] from 1 to 2.
 - Removed [[Defensive (Passive) (Quality)|Defensive]] 1 from the [[Iron Boots]], and reduced their price from 12k [[Rupees]] to 9k.
-- Increased the [[Wounds]] and [[Strain]] healed by the [[Potion - Blue Potion|Blue Potion]] from 6 to 7. Wait shit no I didn’t mean to—
+- Increased the [[Wounds]] and [[Strain]] healed by the [[Potion - Blue Potion|Blue Potion]] from 6 to 7. Wait crap no I didn’t mean to—
 
 ### RPGSessions
 - The Data Library has been added to [[RPGSessions]]! The amazing development team of Joress, Dallas, and Shane implemented it in an incredibly useful way.
@@ -188,7 +245,7 @@
 ### Talents
 - Added a new [[Talents|Talent]]—[[Childish Mind to Noble Ambition]].
 - Added a new [[Talents|Talent]]—[[Clear Waters, Reflect Growth]].
-- Added a new [[Talents|Talent]]—[[Destiny Is At Work, Then]]
+- Added a new [[Talents|Talent]]—[[Counter-Stance]]
 - [[Berserk!]] has been nerfed, back to its regular [[Genesys]] RPG state.
 - Changed “[[Applied Scholarship]]” and “[[Natural]]” to refresh every Day instead of every [[Adventure]]
 - Purchasing [[Parry (Improved)]] is no longer a requirement to purchase [[Perfect Guard]]. It can now only be used once per Round.

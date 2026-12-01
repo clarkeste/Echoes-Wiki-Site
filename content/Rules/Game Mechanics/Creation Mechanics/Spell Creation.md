@@ -12,7 +12,7 @@ tags:
   - Spell-Creation
   - New-Rules
 ---
-*To see how to add Spells to a [[Character Sheet]], see the [[RPGSessions Spellbook|RPG SessionsSpellbook]] article*
+*To see how to add Spells to a [[Character Sheet]], see the [[RPGSessions Spellbook|RPG Sessions Spellbook]] article*
 
 
 Magic in [[Echoes of the Departed|Echoes of the Departed]] a is often very soft and versatile; sorcerers with impressive power can do much with their skill, including a wide variety of different attacks or utilities.
@@ -27,9 +27,9 @@ Each Modifier has a **Magic Point** cost associated with it. Every character, by
 
 When casting a Spell, must suffer 2 [[Strain]].
 
-You can only cast a Spell if it is on your [[Character Sheet]]. There are limits to how many Spells can be on your Character Sheet at once, meaning that there is a limited amount of Spells that can be ‘active’ at any given time. If you want to cast a Spell that is not on your Character Sheet, you must suffer 4 Strain total and flip a Sacred Point.
+You can only cast a Spell if it is on your [[Character Sheet]]. There are limits to how many Spells can be on your Character Sheet at once, meaning that there is a limited amount of Spells that can be ‘active’ at any given time. If you want to cast a Spell that is not active on your Character Sheet, you must suffer 4 Strain total and flip a Sacred Point.
 
-You can have Spells equal to your [[Willpower|Willpower]] + 5 on your sheet at any given time. This means a sorcerer with Willpower 2 would be able to have 7 Spells on their [[Character Sheet|sheet]]. To change the Spells on your sheet, or add another Spell to it, you need one hour of [[Downtime|Downtime]]. 
+You can have Spells equal to your [[Willpower|Willpower]] + [[Force]] + 5 active on your sheet at any given time. This means a sorcerer with Willpower 2 and a single rank in [[Force]] would be able to have 8 Spells on their [[Character Sheet|sheet]]. To change the Spells on your sheet, or add another Spell to it, you need one hour of [[Downtime|Downtime]].
 
 Here are the Base Powers—they form the foundation of your Spells! First step in making a Spell is to select a Base Power.
 
@@ -63,13 +63,13 @@ Here are the Modifiers. After you select a Base Power, the next step is to selec
 - [[Guided (Modifier)|Guided]] (6)
 - [[Increase Power (Modifier)|Increase Power]] (3)
 - [[Increase Range (Modifier)|Increase Range]] (4)
-- [[Knockdown (Modifier)|Knockdown]] (1)
+- [[Knockdown (Modifier)|Knockdown]] (2)
 - [[Linked (Modifier)|Linked]] (2)
 - [[Malice (Modifier)|Malice]] (4)
 - [[Oppressive (Modifier)|Oppressive]] (6)
 - [[Shock (Modifier)|Shock]] (4)
 - [[Stun (Modifier)|Stun]] (3)
-- [[Stun Damage (Modifier)|Stun Damage]] (1)
+- [[Stun Damage (Modifier)|Stun Damage]] (2)
 - [[Sunder (Modifier)|Sunder]] (3)
 - [[Superior (Modifier)|Superior]] (4)
 - [[Vicious (Modifier)|Vicious]] (4)
@@ -79,8 +79,10 @@ You may take the following Drawbacks to reduce the cost of your spell.
 
 - [[Decrease Power (Modifier)|Decrease Power]] (-3)
 - [[Decrease Range (Modifier)|Decrease Range]] (-4)
+- [[Clumsy (Modifier)|Clumsy]] (-3)
 - [[Inaccurate (Modifier)|Inaccurate]] (-2)
 - [[Inferior (Modifier)|Inferior]] (-3)
+- [[Time Limit (Modifier)|Time Limit]] (-2)
 - [[Limited Ammo (Modifier)|Limited Ammo]] (-3)
 - [[Prepare (Modifier)|Prepare]] (-3)
 - [[Slow-Firing (Modifier)|Slow-Firing]] (-2)

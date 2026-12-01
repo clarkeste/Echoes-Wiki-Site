@@ -16,6 +16,8 @@ The Engaged status simply indicates that two things are close enough to each oth
   
 **0-2 Meters of distance** is the distance approximately represented by Engaged.
 
+Engaged Range is a [[Range Bands|Range Band]].
+
 ### Movement
 Moving into Engaged Range of something requires the moving [[Character|Character]] to be in [[Short Range|Short Range]], of it, and then spend one [[Maneuvers|Maneuver]] to enter Engaged.
 

@@ -119,6 +119,8 @@ So that works for Range-based [[Spell Creation|Base Powers]], but what about Dif
 
 Although it is a little unsatisfactory, the best way to do this is to simply set the Range to be the maximum Range of the Spell, set the Difficulty to be what the Spell usually is (so list Endow as 2), and then just ignore the Range-picking modal. Just hit “Skip” or “Cast as-is” (which sometimes appears as “Build pool”) to go directly to the rolling modal. Before rolling, double-check to make sure the amount of [[Difficulty Dice]] is correct for the [[Skill Checks|Check]] you’re undertaking. There is unfortunately no real way to automate this. In some cases, you may have to remove Difficulty Dice, or add additional ones, after using the Range-select modal, as it is entirely superfluous to Spells with set Difficulties.
 
+For [[Manipulate]] or [[Relocate]], Spells which base their [[Difficulty]] off [[Silhouette]], there is really no good option. Leave the Difficulty at 1, and then when rolling, simply modify the amount of Difficulty Dice to be correct.
+
 #### Opposed Checks
 There is one more type of Difficulty, which is when a Spell is an [[Opposed Check]] due to it directly affecting an unwilling, significant [[Character]].
 

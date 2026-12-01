@@ -16,7 +16,9 @@ Superior is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell Cre
 Active: No
 Stacks: No (Singular)
 Limit: 1
-A Superior [[Spell Creation|Spell]] generates automatic 1 [[Advantage|Advantage]] on all Spell [[Skill Checks|Checks]]. Some Spells may have their effects specially amplified as well, in addition to the Advantage.
+A Superior [[Spell Creation|Spell]] generates automatic 1 [[Advantage|Advantage]] on all Spell [[Skill Checks|Checks]]. Some Spells may have their effects or default effects specially amplified as well, in addition to the Advantage. 
+
+Many [[Modifiers]] on various Base Powers, especially more complicated ones like [[Endow]] or [[Invoke]], have their effects changed or enhanced when [[Superior (Passive) (Quality)|Superior]] is added to a Spell.
 
 ### [[Potion Creation]]: Superior (5)
 Rarity: Rare

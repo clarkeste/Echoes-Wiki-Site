@@ -13,6 +13,8 @@ Extreme range is the farthest range at which two personal-scale targets can inte
 
 **70-400 meters of distance** is the distance approximately represented by Extreme.
 
+Extreme Range is a [[Range Bands|Range Band]].
+
 ### Movement
 Moving between Long Range and Extreme Range requires two [[Maneuvers|Maneuvers]], and vice versa.
 

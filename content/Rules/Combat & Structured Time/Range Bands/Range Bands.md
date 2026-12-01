@@ -29,5 +29,5 @@ This means that whereas Short Range is 1 Maneuver big, Medium Range is 2 Maneuve
 
 To codify this, we introduce (Close) and (Far).
 
-A Character at Medium Range can either be at “Medium (Close)”, 2 Maneuvers away, or “Medium (Far)”, 3 Maneuvers away. A Character at Long Range can either be at “Long (Close)”, 4 Maneuvers away, or “Long (Far)”, 5 Maneuvers away. The same applies to Extreme Range.
+A Character at Medium Range can either be at “Medium (Close)”, 2 Maneuvers away, or “Medium (Far)”, 3 Maneuvers away. A Character at Long Range can either be at “Long (Close)”, 4 Maneuvers away, or “Long (Far)”, 5 Maneuvers away.
 

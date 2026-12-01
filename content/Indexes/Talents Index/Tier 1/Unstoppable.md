@@ -1,10 +1,10 @@
 ---
 tags:
-  - Tier-2
   - Talent-Passive
   - Talent-Defense
   - Talent-Combat-Oriented
-Tier: 2
+  - Tier-2
+Tier: 1
 Activation:
   - Passive
 Ranked: false
@@ -15,7 +15,7 @@ Talent Genre:
   - Combat
 Image:
 ---
-**Tier:** 2
+**Tier:** 1
 **Activation:** Passive
 **Ranked:** No
 

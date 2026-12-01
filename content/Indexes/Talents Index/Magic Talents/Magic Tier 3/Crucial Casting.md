@@ -18,4 +18,4 @@ Image:
 **Activation:** Passive
 **Ranked:** No
 
-May add the “Crucial Casting” [[Modifiers|Modifier]] (5MP) to any [[Spell Creation|Spell]] using the [[Attack|Attack]] [[Spell Creation#Base Powers|Base Power]] to lower the [[Critical Rating]] of the Spell from 3 to 2. Can only be used once per Spell.
+May add the “Crucial Casting” [[Modifiers|Modifier]] (5MP) to any [[Spell Creation|Spell]] using the [[Attack|Attack]] [[Spell Creation#Base Powers|Base Power]] or [[Manipulate]] [[Spell Creation|Base Power]]. On Attack, it lower the [[Critical Rating]] of the Spell from 3 to 2. On Manipulate, it lowers the Critical Rating of any Hurl Check by 1, to a minimum of 1.

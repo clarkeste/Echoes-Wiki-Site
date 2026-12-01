@@ -106,7 +106,7 @@ When using Brace For Impact, requiring a [[Ship Combat, and Vehicles#Ship Maneuv
 ##### Collide 
 The Collide [[Ship Combat, and Vehicles#Ship Maneuvers|Ship Maneuver]] may only be done if the active Ship or vehicle ‘has the Advantage’ by completing the [[Ship Combat, and Vehicles#Gain The Advantage|Gain The Advantage]] [[Ship Combat, and Vehicles#Ship Actions|Action]]. Additionally, the Ship or vehicle must be within [[Engaged Range]] of the target of Collide.
 
-When using Collide, the targeted Ship is dealt [[Damage]] equal to ten times (10x) the [[Silhouette]] difference between the ramming vessel and the defending vessel, plus an additional 30 Damage. The vessel that used the Collide Ship Maneuver then suffers half the Damage inflicted.
+When using Collide, the targeted Ship is dealt [[Damage]] equal to ten times (10x) the [[Silhouette]] difference between the ramming vessel and the defending vessel, plus an additional 30 Damage. The vessel that used the Collide Ship Maneuver only suffers half the Damage inflicted.
 
 If the ramming vessel is smaller than the targeted vessel, the targeted vessel only suffers 30 [[Damage]].
 

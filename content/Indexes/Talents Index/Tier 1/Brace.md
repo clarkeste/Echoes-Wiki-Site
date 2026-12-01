@@ -20,4 +20,4 @@ Image:
 **Activation:** Active (Maneuver)
 **Ranked:** No
 
-As a [[Maneuvers|Maneuver]] during a [[Combat]] [[Encounter]], the [[Character|Character]] may Brace themselves. This allows a Character to remove three [[Setback Dice]] from their next [[Skill Checks|Skill Check]] or [[Attack Check]].
+As a [[Maneuvers|Maneuver]] during a [[Combat]] [[Encounter]], the [[Character|Character]] may Brace themselves. This allows a Character to remove three [[Setback Dice]] from their next [[Skill Checks|Skill Check]] or [[Attack Check]]. While Braced, a Character cannot be Shoved.

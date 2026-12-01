@@ -11,7 +11,7 @@ Activation:
 Ranked: false
 Unlisted: false
 Magic: true
-XP Cost: 5
+XP Cost: 15
 Talent Genre:
 Image:
 ---

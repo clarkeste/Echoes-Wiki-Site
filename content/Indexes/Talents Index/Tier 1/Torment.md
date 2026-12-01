@@ -9,7 +9,7 @@ tags:
 Tier: 1
 Activation:
   - Passive
-Ranked: false
+Ranked: true
 Unlisted: false
 Magic: false
 XP Cost: 5
@@ -20,6 +20,6 @@ Image:
 ---
 **Tier:** 1 
 **Activation:** Passive 
-**Ranked:** No 
+**Ranked:** Yes 
 
-If a target is [[Disoriented]], [[Staggered]], or [[Prone]], your [[Character|Character]] may add a [[Boost Dice|Boost Die]] to [[Attack Check|Attack Checks]] or [[Social Checks|Social Checks]] that target that enemy.
+If a target is [[Disoriented]], [[Staggered]], or [[Prone]], your [[Character|Character]] may [[Boost Dice]] equal to ranks in Torment to [[Attack Check|Attack Checks]] or [[Social Checks|Social Checks]] that target that enemy.

@@ -18,6 +18,23 @@ In [[Encounter|Encounters]], particularly [[Combat|Combat Encounters]], there wi
 - [[Gas|Gas]]
 - [[Water, Sinking, and Drowning]]
 - [[Malice (Hazard)|Malice]]
+- [[Miasma]]
+- [[Characters Thrown off Edges]]
 
 Keep in mind these are very much just categories, and some Hazards may mix and match, or may introduce new effects.
 
+%% Begin Waypoint %%
+- **[[Hazards]]**
+	- [[Characters Thrown off Edges]]
+	- [[Difficult Terrain]]
+	- [[Ensnaring Terrain]]
+	- [[Fire]]
+	- [[Gas]]
+	- [[index|Hazards]]
+	- [[Light Haze]]
+	- [[Malice (Hazard)|Malice]]
+	- [[Miasma]]
+	- [[Thick Haze]]
+	- [[Water, Sinking, and Drowning]]
+
+%% End Waypoint %%

@@ -1,5 +1,6 @@
 ---
 aliases:
+  - incapacitating
   - incapacitated
   - incapacitates
   - unconscious

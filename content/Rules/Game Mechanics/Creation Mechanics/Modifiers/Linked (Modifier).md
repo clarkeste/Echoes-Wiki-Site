@@ -16,7 +16,7 @@ Linked is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell Creat
 Active: Yes
 Stacks: Yes
 Limit: None
-Linked [[Spell Creation|Spells]] are powers that fire multiple projectiles, or that are designed to give to affect multiple people.
+Linked [[Spell Creation|Spells]] are powers that fire multiple projectiles, or which link two things together more deeply—such as the Spellcaster with their target, or the Spellcaster with some facet of their Spell.
 
 Some Spells are capable of shooting multiple projectiles. With a successful [[Attack|Attack Spell]], the wielder may spend 2 [[Advantage|Advantage]] to gain an additional hit, and may do so a number of times equal to the Spell's Linked rating. Additional hits deal the same amount as the first one.
 

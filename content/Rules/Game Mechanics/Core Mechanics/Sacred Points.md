@@ -38,6 +38,12 @@ A Sacred Point may be used to upgrade the [[Dice Pool]] of a [[Skill Checks|Chec
 This turns a green [[Ability Dice]] into a yellow [[Proficiency Dice]]. If there are no Ability Dice to be converted, it instead adds a new Ability Die.
 ### Activate a Quality
 If your [[Attack Check]] fails to activate a certain [[Qualities|Quality]], you may spend a Sacred Point to immediately activate that as if you spent 2 Advantage on it.
+### Last Chance!
+If a [[Character]] is the target of an [[Attack Check]] which would deal enough [[Strain]] or [[Wounds]] to incapacitate them, a [[Player]] may spend a Sacred Point to reduce the Damage to be exactly enough to put them at their [[Wound Threshold|Wound]] or [[Strain Threshold]]’s limit, but one short of exceeding it, allowing them to keep fighting.
+
+This can only be done if the Attack wouldn’t have increased their current Strain or Wounds by 4 or more above their Threshold, and cannot be done if a Character’s Strain or Wounds prior to the Attack was within 2 points of their Threshold. For example, a Character who has a [[Wound Threshold]] of 15 and is currently suffering 13 Wounds, cannot use a Sacred Point to survive an Attack.
+
+This can only be done once per [[Encounter]] per [[Character]].
 ### Add Triumph or Despair on Wash
 If a Check generates no uncanceled [[Success|Successes]] but additionally has no secondary symbol, such as [[Threat]], [[Advantage]], [[Triumph]], or [[Despair]], a Player may spend a Sacred Point to add a Triumph to the roll. The GM may also spend a point to add a Despair.
 ### Thrown Weapon Alternative Skill

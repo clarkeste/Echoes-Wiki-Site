@@ -15,4 +15,4 @@ Rarity: Rare
 Active: No
 Stacks: No (Singular)
 Limit: 1
-When this [[Weapons|Weapon]] is underwater or has been submerged or has been drenched in water such as from rain within the last two Rounds, its [[Damage#Base Damage|Base Damage]] doubles.
+When this [[Weapons|Weapon]] is underwater or has been submerged or has been drenched in water such as from rain within the last two Rounds, its Weapon [[Damage|Base Damage]] (before adding Brawn) doubles.

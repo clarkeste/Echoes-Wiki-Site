@@ -15,7 +15,7 @@ Stun is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], and [[Spell Cre
 Active: Yes
 Stacks: Yes
 Limit: None
-The Stun Quality interacts with [[Strain|Strain]]; its ability to deal or heal it, or prevent its loss.
+The Stun Quality usually interacts with [[Strain|Strain]]; its ability to deal or heal it, or prevent its loss. Rarely, it may more generally refer to phenomena which has a stunning effect.
 
 When the Stun quality is activated for two [[Advantage|Advantages]] on a successful [[Attack|Attack Spell]], it inflicts Strain equal to the weapon's Stun rating that bypass [[Soak|Soak]].
 

@@ -1,24 +1,24 @@
 ---
 tags:
-  - Tier-5
   - Talent-Strain-Spending
   - Talent-Ship
   - Talent-Mounts
   - Talent-Active
   - Talent-Turn-Economy
-Tier: 5
+  - Tier-4
+Tier: 4
 Activation:
   - Active (Incidental)
 Ranked: false
 Unlisted: false
 Magic: false
-XP Cost: 25
+XP Cost: 20
 Talent Genre:
   - Combat
   - General
 Image:
 ---
-**Tier:** 5 
+**Tier:** 4 
 **Activation:** Active (Incidental) 
 **Ranked:** No 
 

@@ -16,9 +16,9 @@ Oppressive is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell C
 Active: Yes
 Stacks: No (Singular)
 Limit: 1
-Oppressive represents a [[Spell Creation|Spell]] that is more brutal or overwhelming to its target, or the condition it is meant to prevent or cure.
+Oppressive represents a [[Spell Creation|Spell]] that is oppressively powerful; brutal or overwhelming to those who suffer it, or transformatively powerful and changing for those who benefit from it.
 
-When using this quality in an [[Attack|Attack Spell]], add an extra [[Difficulty Dice|Difficulty Die]]. On a Successful [[Skill Checks|Check]], may spend 2 [[Advantage|Advantages]] to add Failures on the target’s [[Attack Check|Attack Checks]] and [[Social Checks]] for turns equal to Oppressive rating by 1 for every 2 Advantages spent. A [[Character|Character]] suffering from this has the [[Oppressed|Oppressed]] [[Status Effects|Status Effect.]] Multiple uses of the [[Qualities|Quality]] stack.
+When using this quality in an [[Attack|Attack Spell]], add an extra [[Difficulty Dice|Difficulty Die]]. On a Successful [[Skill Checks|Check]], may spend 2 [[Advantage|Advantages]] to add [[Failure|Failures]] on the target’s [[Attack Check|Attack Checks]] and [[Social Checks]] for turns equal to Oppressive rating by 1. Add a Failure for every 2 Advantages spent. A [[Character|Character]] suffering from this has the [[Oppressed|Oppressed]] [[Status Effects|Status Effect.]] Multiple uses of the [[Qualities|Quality]] stack.
 
 ### [[Potion Creation]]: Oppressive (6)
 Rarity: Obscure

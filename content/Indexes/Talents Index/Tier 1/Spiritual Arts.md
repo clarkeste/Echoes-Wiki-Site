@@ -28,4 +28,4 @@ For non-Spellcasters, each rank of Spiritual Arts will increase their Magic Poin
 
 When using [[Manipulate]], [[Relocate]], roll using [[Coordination]]. When using [[Endow]], [[Telepathy]], [[Prophecy]], or [[Dispel]], use [[Discipline]]. When using [[Invoke]], use [[Craftsmanship]]. When using [[Life]], use [[Medicine]]. When using [[Attack]], use [[Discipline]] if the Spell has a Range of [[Short Range]] or longer, and use [[Melee-Light]] if it has a Range of [[Engaged Range|Engaged]].
 
-May not use [[Enchantment]]. 
+May not use [[Enchantment]].

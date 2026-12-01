@@ -12,10 +12,14 @@ Medium Range can be up to several dozen meters away. Most reliable bows can reac
 
 **10-40 Meters of distance** is the distance approximately represented by Medium.
 
+Medium Range is a [[Range Bands|Range Band]].
+
 ### Movement
 Moving from [[Short Range|Short Range]] to Medium Range requires only one [[Maneuvers|Maneuver]], and vice versa.
 
 Moving from Medium Range to [[Long Range|Long Range]] requires two [[Maneuvers|Maneuvers]], as the distance between them is longer than between Medium Range and [[Short Range|Short Range]]. This means that in most cases, a [[Character|Character]] cannot close the distance between [[Short Range|Short]] and [[Long Range|Long Range]] in a single Round, as it would take three Maneuvers (one for Short to Medium, two for Medium to Long). The reverse is also true.
+
+Since Medium Range is a longer Range Band, it has both Medium Range (Close) and Medium Range (Far) to determine whether something is 2 Maneuvers or 3 Maneuvers worth of distance away.
 
 ### Attack Difficulty
 In [[Combat|Combat]], the distance between a Character and their target determines the [[Difficulty|Difficulty]] of an [[Attack Check|Attack Check]].

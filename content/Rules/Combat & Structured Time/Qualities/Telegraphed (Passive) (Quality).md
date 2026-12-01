@@ -6,8 +6,9 @@ tags:
   - Combat-Modifiers
   - Options
 aliases:
-  - Telegraph
   - Telegraphing
+  - Telegraphed
+  - Telegraph
 ---
 This Quality is almost exclusively used by [[Adversary|Adversaries]].
 

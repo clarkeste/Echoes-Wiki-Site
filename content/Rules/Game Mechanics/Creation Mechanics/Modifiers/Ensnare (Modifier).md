@@ -16,9 +16,9 @@ Ensnare is a [[Modifiers|Modifier]] used in [[Item Creation|Item]], [[Spell Crea
 Active: No
 Stacks: Yes
 Limit: None
-The effects of Ensnare are often related to slowdowns, or attacks that lock a target in place for a time. When combined with [[Concussive (Modifier)|Concussive]] on a Spell, that Spell becomes icy.
+The effects of Ensnare are often related to slowdowns or the cold, but is also often related to movement more generally. When used on a Spell, that Spell can become icy.
 
-In successful [[Attack|Attack Spells]], may spend 2 [[Advantage]] to [[Immobilized|Immobilize]] the target. An Immobilized target cannot perform any [[Maneuvers]]. An Ensnared target may attempt a [[Difficulty|Hard]] [[Athletics]] check as their action on their turn to break free from the effect.
+In successful [[Attack|Attack Spells]], may spend 2 [[Advantage]] to [[Immobilized|Immobilize]] the target for a number of their Turns equal to the Spell’s Ensnare rating. An Immobilized target cannot perform any [[Maneuvers]]. An Ensnared target may attempt a [[Difficulty|Hard]] [[Athletics]] check as their action on their turn to break free from the effect.
 
 ### [[Potion Creation]]: Ensnare (2)
 Rarity: Uncommon
@@ -33,4 +33,4 @@ Rarity: Uncommon
 Active: Yes
 Stacks: Yes
 Limit: None
-On a successful [[Attack Check]], spend 2 [[Advantage]] to [[Immobilized|Immobilize]] the target. An Immobilized target cannot perform any [[Maneuvers]]. An Ensnared target may attempt a [[Difficulty|Hard]] [[Athletics]] check as their [[Actions|Action]] on their turn to break free from the effect.
+On a successful [[Attack Check]], spend 2 [[Advantage]] to [[Immobilized|Immobilize]] the target for a number of their Turns equal to the Weapon's Ensnare rating. An Immobilized target cannot perform any [[Maneuvers]]. An Ensnared target may attempt a [[Difficulty|Hard]] [[Athletics]] check as their [[Actions|Action]] on their turn to break free from the effect.

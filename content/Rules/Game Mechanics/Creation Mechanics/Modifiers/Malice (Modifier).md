@@ -16,11 +16,9 @@ The effects of Malice are… unpredictable. It is a [[Modifiers|Modifier]] used 
 Active: ???
 Stacks: No (Singular)
 Limit: ???
-To use Malice, one must tap into their hate.
+To use Malice, one must tap into their hate. It does not make itself available to everyone, but any PC can use it. It is a fountain of overflowing, odious power, incredibly potent and the key to some of the most powerful Spells possible—if one is willing to risk it. After all, what are the warnings against it but old legends, rarely remembered in this era of rationality and reason?
 
-On whatever [[Spell Creation|Spell]] it is added on, any [[Skill Checks|Checks]] made to cast that Spell immediately get 1 [[Success|Successes]]. Additionally, the Caster may spend 2 [[Strain]] to get 1 additional auto-Success before the Check, with the limit that they can only go 1 over their [[Strain Threshold]] while doing this. Both these benefits apply to *any* Spell.
-
-There are additional effects on different Spells. On an [[Attack]] Spell, if Malice is activated with two [[Advantage|Advantage]], then the target must roll a [[Resilience]] [[Skill Checks|Check]]. If the Check fails, [[Damage|Damage]] dealt is reduced to 25% and instead reduces the victim’s maximum [[Wound Threshold|Wound Threshold]].
+Malice has different effects on different Spells, often very powerful and violent or twisted in nature. On an [[Attack]] Spell, it adds the [[Malice (Active) (Quality)|Malice]] [[Qualities|Quality]] to the [[Attack Check]].
 
 Caution is recommended. Many who abuse this power are never seen again.
 

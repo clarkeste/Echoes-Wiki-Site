@@ -33,7 +33,7 @@ Steel linked together to make a mesh-like armor, Chainmail Armor is highly effec
 [[Defense|Defense]]: 0
 [[Encumbrance|Encumbrance]]: 3
 
-Special: Can be worn underneath civilian clothing, such as [[Traveler's Clothes]], [[Noble's Finery|Noble’s Finery]], [[Hylian Calditin Clothes]], [[Runner's Attire]], or [[Hebra Coat]]. If this is done, apply the benefits from both [[Armor|Armors]], and the [[Soak]] from the Chainmail Armor. [[Defense]] remains 0. Often worn underneath regular clothes or underneath selective metal armor pieces, the value of which is included in the statblock for Chainmail Armor.
+Special: Can be worn underneath civilian clothing, such as [[Traveler's Clothes]], [[Noble's Finery|Noble’s Finery]], [[Hylian Calditin Clothes]], [[Runner's Attire]], [[Duelist's Outfit]], or [[Hebra Coat]]. If this is done, apply the special effects of the top [[Armor|Armor]], and the [[Soak]] from the Chainmail Armor. [[Defense]] remains 0. Often worn underneath regular clothes or underneath selective metal armor pieces, the value of which is included in the statblock for Chainmail Armor.
 
 Price: 3600 [[Rupees]]
 [[Affiliations|Affiliation]]: None

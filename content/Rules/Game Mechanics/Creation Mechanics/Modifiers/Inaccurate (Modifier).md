@@ -15,7 +15,7 @@ Limit: 4
 For each rank of Inaccurate, add one [[Setback Dice|Setback Die]] to the [[Spell Creation|Spell]] check.
 
 
-### [[Item Creation]]: Decrease Range (-4)
+### [[Item Creation]]: Inaccurate (-2)
 Active: No
 Stacks: Yes
 Limit: 4

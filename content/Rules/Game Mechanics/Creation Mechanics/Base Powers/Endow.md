@@ -20,4 +20,6 @@ An Endow Spell lasts so long as the original Spellcaster is conscious and within
 
 Like almost any other Spell, an Endow Spell can be countered by [[Dispel]].
 
+An individual cannot benefit from two Endow Spells at once. They can only be under the affect of two Endow Spells if one is a curse.
+
 Endow is often used on crops to protect them from disease, which has done much to increase food security throughout Hyrule and the world.
