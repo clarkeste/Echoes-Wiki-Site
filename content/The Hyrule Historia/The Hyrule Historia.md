@@ -15,7 +15,6 @@ aliases:
 	- [[Calatia (Historia)|Calatia]]
 	- [[Calditin City (Historia)|Calditin City]]
 	- [[Capitalist and Nobleman Class]]
-	- [[Carndetti Massacre]]
 	- [[Castle Town (Historia)|Castle Town]]
 	- [[Castle Town Parliamentarians]]
 	- [[Castor City (Historia)|Castor City]]

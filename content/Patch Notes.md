@@ -66,7 +66,7 @@
 
 ### Website
 - Added the [[What Should My Character Be Like?]] article, which should help you when making your [[Character]]’s [[Burdens and Backstory|backstory]] and personality
-- Added a variety of new Hyrule Historia articles, such as [[Era of Chaos (Historia)|Era of Chaos]] and [[Carndetti Massacre]]. Changed some others to comport with minor changes to the backstory. Many typos and errors in the Hyrule Historia were fixed.
+- Added a variety of new Hyrule Historia articles, such as [[Era of Chaos (Historia)|Era of Chaos]]. Changed some others to comport with minor changes to the backstory. Many typos and errors in the Hyrule Historia were fixed.
 - Fixed some links and added new ones where appropriate, such as linking to the [[RPGSessions Spellbook]] article in [[Spell Creation]]
 
 
