@@ -54,6 +54,7 @@
 ### Website
 - [[First Hyrulean Civil War]] and related articles have been updated with additional information from the new edition of Ocarina of Time.
 
+### The Campaign
 And, a little info for those interested in the progress of the campaign returning—it is being worked on. Behind the scenes, I worked a lot on ironing out pretty much every Spell composition, which takes a lot of the stress of uncertainty for me. 
 
 The enemies are also pretty much done; some may be added here and there, but the vast majority are finished. There are current 152 enemies in the game.
