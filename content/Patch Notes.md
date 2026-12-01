@@ -54,6 +54,15 @@
 ### Website
 - [[First Hyrulean Civil War]] and related articles have been updated with additional information from the new edition of Ocarina of Time.
 
+And, a little info for those interested in the progress of the campaign returning—it is being worked on. Behind the scenes, I worked a lot on ironing out pretty much every Spell composition, which takes a lot of the stress of uncertainty for me. 
+
+The enemies are also pretty much done; some may be added here and there, but the vast majority are finished. There are current 152 enemies in the game.
+
+Right now what I am focusing on and need to progress before beginning the game again are the Dungeons and the soundtrack. For the Dungeons, I hope to finish Hyrule Castle, 1-2 Dungeons, and a couple Mini-Dungeons, before beginning again. For the soundtrack, I hope to complete perhaps 5-7 before beginning again. How long this will take I can’t quite be sure; especially in the case of the Dungeons, the amount of time which needs to be dedicated to that can vary considerably. Hyrule Castle, in particular, may take some time.
+
+That said, there are some things I am hoping will speed it up, like major updates to the DungeonDraft software I am using which introduce many features which radically save time, and the use of the Quest Master video game to prototype new Dungeons.
+
+I hope to have the campaign ready sometime before The Legend of Zelda releases in April. Shigeru already scolded me for missing the first brand synergy opportunity by not having it ready when Ocarina of Time came out!
 
 # 1.4.2
 
