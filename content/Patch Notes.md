@@ -255,7 +255,7 @@ I hope to have the campaign ready sometime before The Legend of Zelda releases i
 ### Talents
 - Added a new [[Talents|Talent]]—[[Childish Mind to Noble Ambition]].
 - Added a new [[Talents|Talent]]—[[Clear Waters, Reflect Growth]].
-- Added a new [[Talents|Talent]]—[[Counter-Stance]]
+- Added a new [[Talents|Talent]]—’Destiny Is At Work, Then’ (Removed as of 1.4.3)
 - [[Berserk!]] has been nerfed, back to its regular [[Genesys]] RPG state.
 - Changed “[[Applied Scholarship]]” and “[[Natural]]” to refresh every Day instead of every [[Adventure]]
 - Purchasing [[Parry (Improved)]] is no longer a requirement to purchase [[Perfect Guard]]. It can now only be used once per Round.
