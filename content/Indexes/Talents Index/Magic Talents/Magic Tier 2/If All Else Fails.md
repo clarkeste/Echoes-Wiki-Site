@@ -19,7 +19,7 @@ Image:
 **Activation:** Passive
 **Ranked:** Yes
 
-When purchasing a rank in this [[Talents|Talent]], pick one [[Modifiers|Modifier]] used in [[Spell Creation]]. That Modifier now costs -1 Magic Point, to a minimum of 2. If a Modifier has a cost of 2 by default, add an additional free rank whenever it is added to a Spell. If a Modifier has a cost of 1 by default, add three additional free ranks whenever it is added to a Spell. 
+When purchasing a rank in this [[Talents|Talent]], pick one [[Modifiers|Modifier]] used in [[Spell Creation]]. That Modifier now costs -1 Magic Point, to a minimum of 2. If a Modifier has a cost of 2 by default, add an additional free rank to it when it is present on a Spell. If a Modifier has a cost of 1 by default, add two additional free ranks to it when it is present on a Spell.
 
 Each additional rank in If All Else Fails allows a [[Character]] to add another Modifier discount, including to the same Modifier, if the cost of the Modifier is not already 2 or below.
 
